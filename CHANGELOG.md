@@ -1,3 +1,7 @@
+# 1.0.5
+
+12.1.7 toc update
+
 # 1.0.4a
 
 WoW Forever testing for real this time
